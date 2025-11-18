@@ -1,0 +1,7 @@
+package com.multitenant.exception;
+
+public class FileNotFoundException extends ResourceNotFoundException {
+    public FileNotFoundException(String message) {
+        super(message);
+    }
+}
